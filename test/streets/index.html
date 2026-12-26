@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../icon-192.png">
+<link rel="apple-touch-icon" href="../../icon-180.png">
+<meta name="theme-color" content="#0b1016">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SpeedLazer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="version" content="0cefe9c">
+<title>SpeedLazer 2000 · test · The street</title>
+<base href="p4/web/">
+<style>canvas{width:100%;display:block;aspect-ratio:16 / 9;background:#9fd0f0}#screen{position:relative;container-type:size;aspect-ratio:16 / 9;overflow:hidden}#over,#rules{position:absolute;inset:0;pointer-events:none;font-size:2.6cqh}#over .top{display:none}.left,.right{position:absolute;top:1.6cqh;color:#fff;letter-spacing:.06em;text-shadow:0 0 3px #0b2a44,0 0 6px #0b2a44}.left{left:2.4cqh}.right{right:2.4cqh;display:flex;gap:5cqh}#r-score{font-size:1.35em;font-variant-numeric:tabular-nums}#r-multi{display:flex;align-items:center;gap:1cqh;transform-origin:left}#r-multi b{font-size:2.1em;line-height:1.1;color:#ffe27a}#r-multi i{width:16cqh;height:1.1cqh;background:#0b2a4499;border-radius:1cqh;overflow:hidden}#r-multi u{display:block;height:100%;background:#ffe27a}.right span{transform-origin:top right}.up{animation:up .35s}.down{animation:down .5s}@keyframes up{30%{transform:scale(1.35)}}@keyframes down{20%{transform:scale(.8);filter:brightness(.6) sepia(1) saturate(8) hue-rotate(-40deg)}}#r-middle{position:absolute;inset:30% 12% auto;text-align:center;color:#fff;background:#0b1a28d9;border:.3cqh solid #7fe7ff;border-radius:1.5cqh;padding:2cqh 4cqh}#r-middle[hidden]{display:none}#r-middle h1{margin:0;font-size:2em;letter-spacing:.1em}#r-middle p{margin:.5em 0 0}#radio{position:absolute;left:1.6cqh;bottom:1.4cqh;height:14cqh;display:flex;align-items:center;padding-right:1.4cqh;background:#06150dee;border:.35cqh solid #2f8f58;border-radius:1cqh;overflow:hidden}#radio.high{left:auto;right:1.6cqh;bottom:auto;top:10cqh}#radio.high p{width:62cqh}#radio[hidden]{display:none}#radio .tube{position:relative;height:100%;aspect-ratio:1;flex:none;border-right:.3cqh solid #2f8f58;background:#04140b}#radio .tube canvas{width:100%;height:100%;aspect-ratio:auto;background:none}#radio .tube:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(#0000 0 2px,#02110899 2px 3px),radial-gradient(#0000 52%,#010a05cc);box-shadow:inset 0 0 1.6cqh #3bd67d40}#radio div{padding-left:1.4cqh}#radio p{margin:0;width:84cqh;min-height:2.6em;color:#9dffc0;font-size:1.15em;line-height:1.3;text-shadow:0 0 8px #3bd67d}#radio b{display:block;color:#5fd68f;font-size:.85em;line-height:1.3;letter-spacing:.12em}#radio b[hidden],#radio .tube[hidden]{display:none}#hint{position:absolute;transform:translate(-50%,5cqh);padding:.8cqh 1.8cqh;color:#fff;background:#0b1a28c0;border:.3cqh solid #fff;border-radius:1cqh;letter-spacing:.1em;animation:hint .9s infinite alternate}#hint[hidden]{display:none}@keyframes hint{to{transform:translate(-50%,6.2cqh)}}#pads,#halt{display:none}.touch.playing #pads{position:fixed;inset:0;display:block;pointer-events:none;font:700 9px/1 ui-monospace,Menlo,Consolas,monospace;--right: max(16px, env(safe-area-inset-right));--low: max(16px, env(safe-area-inset-bottom))}#pads button{position:absolute;right:var(--right);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:64px;height:64px;padding:0;pointer-events:auto;touch-action:none;font:inherit;letter-spacing:.04em;color:#fff;background:#0b1a2873;border:1.5px solid #ffffff80;border-radius:50%;opacity:.75}#pads svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#pads #t-bomb{bottom:var(--low);border-color:#ffb43c}#pads #t-weapon{bottom:calc(var(--low) + 78px);border-color:#7fe7ff}#pads #t-pause,#pads #t-sound{top:max(38px,11vh);width:44px;height:44px;border-width:1px;opacity:.6}#pads #t-sound{top:calc(max(38px,11vh) + 52px)}#pads #t-pause svg,#pads #t-sound svg{width:20px;height:20px}body:is(.muted,.no-sound) #pads .on,body:not(.muted,.no-sound) #pads .off{display:none}.no-sound #pads #t-sound{color:#ffb43c;border-color:#ffb43c;opacity:1}.playing #halt:not([hidden]){position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6em;padding:1.5em;color:#fff;background:#0b1016b3;border:0;font:16px/1.3 ui-monospace,Menlo,Consolas,monospace;touch-action:none}#halt b{font-size:1.6em;letter-spacing:.08em}#halt .up{display:none}@media(orientation:portrait){#halt .up{display:block}#halt .flat{display:none}}@media(max-height:560px){.touch :is(#over,#rules){font-size:3.6cqh}.touch .right{gap:4cqh}.touch #radio{height:16cqh}.touch #radio p{width:100cqh;font-size:1.05em}.touch #radio.high{right:auto;left:1.6cqh;top:20cqh}.touch #radio.high p{width:84cqh}.touch #r-middle{inset:26% 12% auto}}</style>
+<style>:root{color-scheme:dark}body{margin:0;height:100vh;display:grid;place-items:center;overflow:hidden;background:#0b1016;color:#d5dde6;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace}#screen{width:min(100vw,100vh * 16 / 9)}.touch{position:fixed;inset:0;height:100vh;height:100dvh;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}.touch #screen{width:min(100vw,100vh * 16 / 9);width:min(100vw,100dvh * 16 / 9)}.touch.playing{touch-action:none}#old{position:absolute;inset:0;height:100%;background:none;pointer-events:none}.playing #old{opacity:0;transition:opacity .6s}body:not(.playing) :is(#over,#rules){visibility:hidden}#front{position:fixed;inset:0;overflow:auto;display:flex;flex-direction:column;align-items:center;gap:1.4em;padding:7vh 1.5em 2.4vh;box-sizing:border-box;text-align:center;font-size:max(12px,min(2.6vh,1.46vw));background:#0b1016}#shade{position:fixed;inset:0;z-index:-1;height:100%;aspect-ratio:auto;background:none}#front.seen{background:none}#front[hidden],#old[hidden]{display:none}#front h1{margin:0;width:min(100%,118vh,78vw)}#front svg{display:block;width:100%;overflow:visible}#front p{margin:0;text-wrap:balance;color:#fff;font-size:1.15em;text-shadow:0 0 4px #0b1016,0 0 10px #0b1016}#front button{font:inherit;font-weight:700;font-size:1.5em;color:#0b1016;background:linear-gradient(#ffe27a,#ffb43c);border:0;border-radius:.25em;padding:.5em 1.8em;cursor:pointer;box-shadow:0 0 1.2em #ff8a2a80}#front button:disabled{color:#a9b8c6;background:#1b2733;box-shadow:none;cursor:default}#front dl{display:flex;flex-wrap:wrap;justify-content:center;gap:.5em 1.8em;margin:auto 0 0;font-size:max(11px,.72em)}#front dl div{display:flex;gap:.6em;align-items:baseline}#front dt{color:#a9b8c6}#front dd{margin:0}#front kbd{display:inline-block;min-width:1.1em;margin-right:.2em;padding:0 .3em;border:1px solid #5a6b7b;border-radius:.25em;font:inherit;text-align:center;color:#fff;background:#0b101699}#front small,#front a{color:#a9b8c6}.touch #front .keys,body:not(.touch) #front .fingers,.home,.turn{display:none}.touch #front dl{font-size:13px;padding:.5em 1.2em;border-radius:.4em;background:#0b1016b3}.touch #front dd{color:#fff}.touch #front{gap:1em;padding:max(3.5vh,env(safe-area-inset-top)) max(1.5em,env(safe-area-inset-right)) max(2.4vh,env(safe-area-inset-bottom)) max(1.5em,env(safe-area-inset-left));touch-action:manipulation}@media(orientation:portrait){.touch #front{justify-content:center;gap:1.8em;font-size:14px}.touch #front .fingers{display:none}.touch .turn{display:block}}@media not (display-mode:browser){.iphone .home{display:none!important}}.iphone .home{display:block}.iphone .sound:after{content:" (silent mode off)"}#front small{margin-top:-.5em;font-size:max(11px,.66em)}</style>
+<div id="screen">
+  <canvas id="view"></canvas><canvas id="old"></canvas><div id="over"></div><div id="rules"></div>
+</div>
+<main id="front">
+  <canvas id="shade"></canvas>
+  <h1><svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -5 235 29" role="img" aria-label="SpeedLazer 2000">
+        <style>g path { stroke-width: 3.6; } g .edge { stroke: #0a1c3a; stroke-width: 6.4; filter: drop-shadow(0 0 2.5px #2f9bff); } .shot { filter: drop-shadow(0 0 1.5px #2f9bff); }</style>
+        <defs>
+          <linearGradient id="white" x1="0" x2="0" y1="-2" y2="16" gradientUnits="userSpaceOnUse"><stop offset=".45" stop-color="#fff"/><stop offset=".55" stop-color="#b9d9f2"/><stop offset="1" stop-color="#eaf6ff"/></linearGradient>
+          <linearGradient id="orange" x1="0" x2="0" y1="-2" y2="16" gradientUnits="userSpaceOnUse"><stop offset=".1" stop-color="#ffd27a"/><stop offset=".5" stop-color="#ff7a1f"/><stop offset="1" stop-color="#e8430c"/></linearGradient>
+          <linearGradient id="shot"><stop stop-color="#2f9bff" stop-opacity="0"/><stop offset=".7" stop-color="#2f9bff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+        </defs>
+        <g transform="skewX(-14)" fill="none" stroke-miterlimit="3">
+          <path class="edge" d="M14.8,0H5L3,2V5L5,7H11L13,9V12L11,14H1.2M18.6,15.8V0H26.6L28.6,2V6L26.6,8H18.6M46,0H34.2V14H46M34.2,7H43.2M61.6,0H49.8V14H61.6M49.8,7H58.8M65.4,0H72.4L75.4,3V11L72.4,14H65.4ZM81,-1.8V14H91.6M94.4,15.8V3L97.4,0H101.4L104.4,3V15.8M94.4,9.4H104.4M108.6,0H120L110,14H121.4M137.4,0H125.6V14H137.4M125.6,7H134.6M141.2,15.8V0H149.2L151.2,2V6L149.2,8H141.2M145.8,8L151.2,15.8M160,0H169.8L171.8,2V5L169.8,7H163.8L161.8,9V14H173.6M179.4,0H185.4L187.4,2V12L185.4,14H179.4L177.4,12V2ZM195,0H201L203,2V12L201,14H195L193,12V2ZM210.6,0H216.6L218.6,2V12L216.6,14H210.6L208.6,12V2Z"/>
+          <path stroke="url(#white)" d="M14.8,0H5L3,2V5L5,7H11L13,9V12L11,14H1.2M18.6,15.8V0H26.6L28.6,2V6L26.6,8H18.6M46,0H34.2V14H46M34.2,7H43.2M61.6,0H49.8V14H61.6M49.8,7H58.8M65.4,0H72.4L75.4,3V11L72.4,14H65.4ZM81,-1.8V14H91.6M94.4,15.8V3L97.4,0H101.4L104.4,3V15.8M94.4,9.4H104.4M108.6,0H120L110,14H121.4M137.4,0H125.6V14H137.4M125.6,7H134.6M141.2,15.8V0H149.2L151.2,2V6L149.2,8H141.2M145.8,8L151.2,15.8"/>
+          <path stroke="url(#orange)" d="M160,0H169.8L171.8,2V5L169.8,7H163.8L161.8,9V14H173.6M179.4,0H185.4L187.4,2V12L185.4,14H179.4L177.4,12V2ZM195,0H201L203,2V12L201,14H195L193,12V2ZM210.6,0H216.6L218.6,2V12L216.6,14H210.6L208.6,12V2Z"/>
+        </g>
+        <path class="shot" fill="url(#shot)" d="M0,21.4 L206,20.4 Q220,21.4 206,22.4Z"/>
+      </svg></h1>
+  <p id="line">Your own drones have turned against you. Take them down.</p>
+  <button id="go" disabled>Loading…</button>
+  <p class="turn">Turn your phone sideways to play.</p>
+  <dl class="fingers">
+    <div><dt>Fly</dt><dd>drag anywhere</dd></div>
+    <div><dt>Fire</dt><dd>by itself</dd></div>
+    <div><dt>Weapon, bomb</dt><dd>buttons on the right</dd></div>
+  </dl>
+  <dl class="keys">
+    <div><dt>Fly</dt><dd><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dd></div>
+    <div><dt>Fire</dt><dd><kbd>Z</kbd> or <kbd>Space</kbd></dd></div>
+    <div><dt>Weapon</dt><dd><kbd>X</kbd></dd></div>
+    <div><dt>Bomb</dt><dd><kbd>C</kbd></dd></div>
+    <div><dt>Sound on or off</dt><dd><kbd>M</kbd></dd></div>
+  </dl>
+  <small class="home">Full screen: tap Share, then Add to Home Screen.</small>
+  <small><span class="keys">A gamepad works too · </span><span class="sound">Best with the sound on</span> · <a href="../../CREDITS.txt">Credits</a></small>
+</main>
+<script>
+  function lost() {
+    document.getElementById("line").textContent = "Part of the game did not come through. Check your connection.";
+    const go = document.getElementById("go");
+    go.disabled = false; go.textContent = "Try again"; go.onclick = () => location.reload();
+  }
+</script>
+<script type="module" src="game-3WFSK4WM.js" onerror="lost()"></script>
